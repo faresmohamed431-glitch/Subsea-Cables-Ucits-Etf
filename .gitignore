@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-singlefile/
+.tools/
+__pycache__/
+*.pyc
+.yfinance_cache/
+.DS_Store
